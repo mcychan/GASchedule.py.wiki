@@ -1,2 +1,3 @@
-[Lakshmi, R. et al. “A New Biological Operator in Genetic Algorithm for Class Scheduling Problem.” International Journal of Computer Applications 60 (2012): 6-11.](https://research.ijcaonline.org/volume60/number12/pxc3884293.pdf)<br />
+[Lakshmi, R. et al. “A New Biological Operator in Genetic Algorithm for Class Scheduling Problem.” International Journal of Computer Applications 60 (2012): 6-11.](https://research.ijcaonline.org/volume60/number12/pxc3884293.pdf)<br /><br />
+[K.Deb, A.Pratap, S.Agrawal, T.Meyarivan, A fast and elitist multiobjective genetic algorithm: NSGA-II, IEEE Transactions on Evolutionary Computation 6 (2002) 182–197.](https://www.iitk.ac.in/kangal/Deb_NSGA-II.pdf)<br /><br />
 For backward compatibility, please refer to [Making a Class Schedule Using a Genetic Algorithm with C++](https://www.codeproject.com/Articles/23111/Making-a-Class-Schedule-Using-a-Genetic-Algorithm)
